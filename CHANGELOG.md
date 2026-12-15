@@ -1,6 +1,10 @@
 # Changelog
 
 ## 2026-12-15
+- Files: site/index.html, site/style.css, CHANGELOG.md
+- Home page: the three review images under Finished Examples were cropped to 4:3 (text cut off, stars clipped). They now show in full. The "Finished Examples" heading no longer looks like a link (accent colour and underline); it matches the other headings but still links to the portfolio.
+
+## 2026-12-15
 - Files: CLAUDE.md, CHANGELOG.md
 - Corrected the email notes in CLAUDE.md. DNS shows SMTP2GO is set up (SPF includes it and its CNAMEs exist), so replies can go out as hello@shaunbrake.com. The old line saying there was no SMTP2GO contradicted the contact form section. Also fixed a garbled sentence in the Hosting section. No change to the website itself.
 
