@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16
+- Files: CLAUDE.md (untracked), CHANGELOG.md
+- CLAUDE.md is no longer tracked in git. It holds working notes for Claude (hosting, email setup) that should not be in a public repo. The file stays on Rich's PC and is listed in .git/info/exclude. No change to the website itself.
+
 ## 2026-12-15
 - Files: site/index.html, site/style.css, CHANGELOG.md
 - Home page: the three review images under Finished Examples were cropped to 4:3 (text cut off, stars clipped). They now show in full. The "Finished Examples" heading no longer looks like a link (accent colour and underline); it matches the other headings but still links to the portfolio.
