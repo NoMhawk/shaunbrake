@@ -1,6 +1,10 @@
 # Changelog
 
 ## 2026-12-23
+- Files: site/bathrooms/index.html, site/carpentry/index.html, site/evercreech/index.html, site/extensions/index.html, site/groundworks/index.html, site/kitchens/index.html, site/portfolio/index.html, site/roofing/index.html, CHANGELOG.md
+- Fixed the same two banner typos on the other eight pages that use the banner: "UNDER OUT BELTS" is now "UNDER OUR BELTS" and "WE SPECALIZE" is now "WE SPECIALISE". Approved by Rich.
+
+## 2026-12-23
 - Files: site/castle-cary/index.html, site/glastonbury/index.html, site/shepton-mallet-builder/index.html, CHANGELOG.md
 - Fixed two typos in the top banner on the Castle Cary, Glastonbury and Shepton Mallet pages: "UNDER OUT BELTS" is now "UNDER OUR BELTS" and "WE SPECALIZE" is now "WE SPECIALISE". Approved by Rich.
 
