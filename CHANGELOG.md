@@ -1,6 +1,10 @@
 # Changelog
 
 ## 2026-12-23
+- Files: site/castle-cary/index.html, site/glastonbury/index.html, site/shepton-mallet-builder/index.html, site/evercreech/index.html, site/portfolio/index.html, site/roofing/index.html, CHANGELOG.md
+- Added one missing space after a link on each of these six pages (for example "roofingneeds" now reads "roofing needs"). Same fault as the home page fix. No other wording changed.
+
+## 2026-12-23
 - Files: site/index.html, CHANGELOG.md
 - Home page, Carpentry section: added the missing space after two links, so "carpentryneeds" now reads "carpentry needs" and "extensionsand" reads "extensions and". No other wording changed.
 
